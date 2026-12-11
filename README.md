@@ -33,6 +33,7 @@ export default function App() {
 }
 ```
 
+- The default font is **Poppins**, falling back to the system font. The package doesn't bundle it, so load it in your app (e.g. `<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">`), or set `theme.token.fontSans` to another font.
 - `mode`: `"light" | "dark" | "system"`. Read or change it with `useConfig()`.
 - `theme.token`: overrides any design token. Every token in `globals.css` can be set: core colors (`primary`, `background`, `border`, …), `radius`, `fontSans`, `overlay`, `chart1`–`chart5`, `sidebar*` and the `code*` syntax colors. `themeTokenNames` lists them all.
 - `radius` scales every corner: smaller and larger elements use fixed multiples of it, so `"0rem"` makes everything square.

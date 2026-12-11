@@ -26,6 +26,8 @@ Run `npm run typecheck` and `npm test` before calling work done.
 ## Layout
 
 - `src/components/ui/*.tsx`: one component file each, plus `*.stories.tsx` next to it.
+- `src/components/blocks/`: UXArmy-specific compositions of the primitives (e.g. `AppSidebar`). Add each to the theme guard in `src/theme.test.ts`.
+- `src/components/brand/`: logo components. The only place fixed brand hex colors are allowed.
 - `src/index.ts`: the only public API. Every new component must be exported here.
 - `src/provider/config-provider.tsx`: `ConfigProvider` (mode, theme tokens, Toaster, TooltipProvider).
 - `src/styles/globals.css`: all design tokens.

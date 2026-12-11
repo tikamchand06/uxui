@@ -62,6 +62,8 @@ export * from "./components/ui/toggle";
 export * from "./components/ui/tooltip";
 export * from "./components/ui/trace";
 export * from "./hooks/use-mobile";
+export * from "./components/blocks/app-sidebar";
+export * from "./components/brand/uxarmy-logo";
 export * from "./provider/config-provider";
 export { toast } from "sonner";
 export { cn } from "./lib/utils";

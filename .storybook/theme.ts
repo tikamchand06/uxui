@@ -2,6 +2,7 @@ import type { ThemeConfig } from "../src/provider/config-provider";
 
 export const brands = {
   default: { label: "Neutral", light: "", dark: "" },
+  uxarmy: { label: "UXArmy", light: "#3D5AFE", dark: "#7B91FF" },
   indigo: { label: "Indigo", light: "#4f46e5", dark: "#818cf8" },
   blue: { label: "Blue", light: "#2563eb", dark: "#60a5fa" },
   teal: { label: "Teal", light: "#0f766e", dark: "#5eead4" },

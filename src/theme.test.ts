@@ -10,6 +10,7 @@ const sourceFiles = [
   ...readdirSync(join(src, "components/ui"))
     .filter((f) => f.endsWith(".tsx") && !f.includes(".stories.") && !f.includes(".test."))
     .map((f) => `components/ui/${f}`),
+  "components/blocks/app-sidebar.tsx",
   "lib/highlighter.tsx",
 ];
 
