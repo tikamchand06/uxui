@@ -1,6 +1,6 @@
 {
   "name": "@uxarmy/ui",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "UXArmy design system built on shadcn/ui",
   "type": "module",
   "repository": "github:uxarmy/uxarmy-ui",
